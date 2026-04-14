@@ -1,20 +1,16 @@
 import { useState } from "react";
 import { AppProvider } from "./context/AppContext";
-<<<<<<< HEAD
 
 // Auth
 import Login from "./pages/Login";
 
 // Server/Bank side
-=======
->>>>>>> 44956b705ff2ee409c1fd895acf849ca9452f94a
 import Layout from "./components/layout/Layout";
 import Dashboard from "./pages/Dashboard";
 import LoanApplication from "./pages/LoanApplication";
 import OfficerReview from "./pages/OfficerReview";
 import ModelMonitoring from "./pages/ModelMonitoring";
 import ABTesting from "./pages/ABTesting";
-<<<<<<< HEAD
 
 // User/Borrower side
 import UserLayout from "./components/layout/UserLayout";
@@ -73,26 +69,10 @@ export default function App() {
       case "user-status":    return <UserLoanStatus />;
       case "user-repayment": return <UserRepayment />;
       default:               return <UserDashboard />;
-=======
-import "./assets/styles/globals.css";
-
-export default function App() {
-  const [activePage, setActivePage] = useState("dashboard");
-
-  const renderPage = () => {
-    switch (activePage) {
-      case "dashboard": return <Dashboard />;
-      case "application": return <LoanApplication />;
-      case "officer": return <OfficerReview />;
-      case "monitoring": return <ModelMonitoring />;
-      case "abtesting": return <ABTesting />;
-      default: return <Dashboard />;
->>>>>>> 44956b705ff2ee409c1fd895acf849ca9452f94a
     }
   };
 
   return (
-<<<<<<< HEAD
     <AppProvider officerData={officerData}>
       {portal === "bank" ? (
         <Layout
@@ -116,12 +96,3 @@ export default function App() {
   );
 }
 
-=======
-    <AppProvider>
-      <Layout activePage={activePage} setActivePage={setActivePage}>
-        {renderPage()}
-      </Layout>
-    </AppProvider>
-  );
-}
->>>>>>> 44956b705ff2ee409c1fd895acf849ca9452f94a

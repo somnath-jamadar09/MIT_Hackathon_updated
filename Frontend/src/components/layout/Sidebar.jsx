@@ -8,11 +8,7 @@ const navItems = [
   { id: "abtesting",    icon: "⊜", label: "A/B Testing",     sub: "Experiments" },
 ];
 
-<<<<<<< HEAD
 export default function Sidebar({ activePage, setActivePage, onLogout }) {
-=======
-export default function Sidebar({ activePage, setActivePage }) {
->>>>>>> 44956b705ff2ee409c1fd895acf849ca9452f94a
   const { notifications, currentOfficer } = useApp();
   const urgentCount = notifications.filter((n) => n.urgent).length;
 
@@ -93,11 +89,7 @@ export default function Sidebar({ activePage, setActivePage }) {
 
       {/* Officer Info */}
       <div style={{ padding: "16px 16px 24px", borderTop: "1px solid var(--border-subtle)" }}>
-<<<<<<< HEAD
         <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
-=======
-        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
->>>>>>> 44956b705ff2ee409c1fd895acf849ca9452f94a
           <div style={{
             width: 34, height: 34, borderRadius: 8,
             background: "linear-gradient(135deg, var(--accent-purple), #6040c0)",
@@ -109,7 +101,6 @@ export default function Sidebar({ activePage, setActivePage }) {
             <div style={{ fontSize: 10, color: "var(--accent-green)" }}>● {currentOfficer.role.replace(/_/g," ")}</div>
           </div>
         </div>
-<<<<<<< HEAD
         {onLogout && (
           <button onClick={onLogout} style={{
             width: "100%", padding: "8px 12px", borderRadius: "var(--radius-md)",
@@ -124,8 +115,6 @@ export default function Sidebar({ activePage, setActivePage }) {
             ⎋ Sign Out
           </button>
         )}
-=======
->>>>>>> 44956b705ff2ee409c1fd895acf849ca9452f94a
       </div>
     </aside>
   );

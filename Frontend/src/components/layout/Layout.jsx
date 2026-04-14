@@ -1,10 +1,6 @@
 import Sidebar from "./Sidebar";
 
-<<<<<<< HEAD
 export default function Layout({ children, activePage, setActivePage, onLogout }) {
-=======
-export default function Layout({ children, activePage, setActivePage }) {
->>>>>>> 44956b705ff2ee409c1fd895acf849ca9452f94a
   const pageTitles = {
     dashboard:   { title: "LoanGuard Overview", subtitle: "Real-time KPIs, model health, and decision metrics" },
     application: { title: "New Loan Application", subtitle: "AI-powered risk scoring with confidence & profit analysis" },
@@ -17,11 +13,7 @@ export default function Layout({ children, activePage, setActivePage }) {
 
   return (
     <div style={{ display: "flex", minHeight: "100vh" }}>
-<<<<<<< HEAD
       <Sidebar activePage={activePage} setActivePage={setActivePage} onLogout={onLogout} />
-=======
-      <Sidebar activePage={activePage} setActivePage={setActivePage} />
->>>>>>> 44956b705ff2ee409c1fd895acf849ca9452f94a
       <div style={{ marginLeft: 240, flex: 1, display: "flex", flexDirection: "column" }}>
         {/* Topbar inline */}
         <header style={{
