@@ -9,8 +9,6 @@ import Layout from "./components/layout/Layout";
 import Dashboard from "./pages/Dashboard";
 import LoanApplication from "./pages/LoanApplication";
 import OfficerReview from "./pages/OfficerReview";
-import ModelMonitoring from "./pages/ModelMonitoring";
-import ABTesting from "./pages/ABTesting";
 
 // User/Borrower side
 import UserLayout from "./components/layout/UserLayout";
@@ -18,6 +16,7 @@ import UserDashboard from "./pages/user/UserDashboard";
 import UserApplyLoan from "./pages/user/UserApplyLoan";
 import UserLoanStatus from "./pages/user/UserLoanStatus";
 import UserRepayment from "./pages/user/UserRepayment";
+import UserEMISuggester from "./pages/user/UserEMISuggester";
 
 import "./assets/styles/globals.css";
 
@@ -56,8 +55,6 @@ export default function App() {
       case "dashboard":   return <Dashboard />;
       case "application": return <LoanApplication />;
       case "officer":     return <OfficerReview />;
-      case "monitoring":  return <ModelMonitoring />;
-      case "abtesting":   return <ABTesting />;
       default:            return <Dashboard />;
     }
   };
@@ -68,6 +65,7 @@ export default function App() {
       case "user-apply":     return <UserApplyLoan />;
       case "user-status":    return <UserLoanStatus />;
       case "user-repayment": return <UserRepayment />;
+      case "user-emi":       return <UserEMISuggester />;
       default:               return <UserDashboard />;
     }
   };

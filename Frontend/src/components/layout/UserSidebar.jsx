@@ -3,6 +3,7 @@ const userNavItems = [
   { id: "user-apply",      icon: "⊕", label: "Apply for Loan",  sub: "New Application" },
   { id: "user-status",     icon: "⊞", label: "Loan Status",     sub: "Track Progress" },
   { id: "user-repayment",  icon: "⊛", label: "Repayment",       sub: "EMI & Schedule" },
+  { id: "user-emi",        icon: "⊹", label: "EMI Suggester",   sub: "Plan & Compare" },
 ];
 
 export default function UserSidebar({ activePage, setActivePage, onLogout, user }) {

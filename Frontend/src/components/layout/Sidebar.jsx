@@ -4,8 +4,6 @@ const navItems = [
   { id: "dashboard",    icon: "◈", label: "Overview",       sub: "KPIs & Metrics" },
   { id: "application",  icon: "⊕", label: "New Application", sub: "Score & Decide" },
   { id: "officer",      icon: "⊞", label: "Officer Review",  sub: "Human-in-Loop" },
-  { id: "monitoring",   icon: "⊛", label: "ML Monitoring",   sub: "Drift & Health" },
-  { id: "abtesting",    icon: "⊜", label: "A/B Testing",     sub: "Experiments" },
 ];
 
 export default function Sidebar({ activePage, setActivePage, onLogout }) {
