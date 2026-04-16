@@ -130,10 +130,10 @@ export default function UserRepayment() {
               { label: "Total Payable",     value: `₹${totalPayable.toLocaleString()}`,                 color: "var(--text-primary)" },
               { label: "Interest Rate",     value: `${selectedLoan.rate}% p.a.`,                       color: "var(--accent-cyan)" },
               { label: "Disbursed On",      value: selectedLoan.disbursed,                             color: "var(--text-secondary)" },
-            ].map(([l, v, c]) => (
-              <div key={l} style={{ display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "1px solid var(--border-subtle)" }}>
-                <span style={{ fontSize: 12, color: "var(--text-muted)" }}>{l}</span>
-                <span style={{ fontSize: 12, color: c, fontWeight: 600, fontFamily: "var(--font-body)" }}>{v}</span>
+            ].map(({ label, value, color }) => (
+              <div key={label} style={{ display: "flex", justifyContent: "space-between", padding: "8px 0", borderBottom: "1px solid var(--border-subtle)" }}>
+                <span style={{ fontSize: 12, color: "var(--text-muted)" }}>{label}</span>
+                <span style={{ fontSize: 12, color: color, fontWeight: 600, fontFamily: "var(--font-body)" }}>{value}</span>
               </div>
             ))}
           </div>

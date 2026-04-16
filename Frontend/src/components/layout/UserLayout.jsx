@@ -6,6 +6,7 @@ export default function UserLayout({ children, activePage, setActivePage, onLogo
     "user-apply":      { title: "Apply for a Loan", subtitle: "Fast, AI-powered application with instant risk feedback" },
     "user-status":     { title: "Loan Status",      subtitle: "Track your application and understand the AI decision" },
     "user-repayment":  { title: "Repayment Centre", subtitle: "EMI schedule, prepayment options, and loan breakdown" },
+    "user-emi":        { title: "EMI Suggester",    subtitle: "Plan your EMI, compare tenures, and find the best fit" },
   };
 
   const { title, subtitle } = pageTitles[activePage] || {};
